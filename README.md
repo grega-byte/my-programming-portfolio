@@ -1,4 +1,4 @@
-# Grega | Computer Science
+# Greg | Computer Science
 
 MSc Computer Science (Conversion) student at University College Dublin (UCD).
 
