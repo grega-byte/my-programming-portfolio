@@ -1,0 +1,24 @@
+TRUMP GAME RULES
+================
+
+Objective
+---------
+Win tricks for your team. The game uses the project's own trick-taking rules.
+
+Players and setup
+-----------------
+Trump requires exactly four players in two teams. In the menu setup, Players 1 and 3 form Team 1; Players 2 and 4 form Team 2. The game deals thirteen cards to each player. It then selects a trump suit at random. Player 1 leads the first trick.
+
+Playing a trick
+---------------
+Each player plays one card, in turn. The first card sets the led suit. If you have a card of the led suit, you must play that suit. If you do not have one, you may play any card.
+
+The strongest card in the trump suit wins over cards outside trump. If no trump card is played, the highest card of the led suit wins. Card order is 2 through 10, then Jack, Queen, King and Ace. If cards have equal strength, the first card played keeps the lead.
+
+The winner of a trick leads the next one. Human players select a card by its number. Computer players use the selected Random, Greedy or Tactical strategy. The game pauses to pass the device to each player during normal play.
+
+Scoring and end of game
+-----------------------
+The winning player's team earns one point for each trick. After thirteen tricks, the team with more tricks wins. If both teams have the same number of tricks, the game reports a draw.
+
+This game does not use bidding or other rules that are not implemented in the project.

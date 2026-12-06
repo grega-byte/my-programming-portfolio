@@ -1,0 +1,34 @@
+SWITCH RULES
+============
+
+Objective
+---------
+Be the first player to play every card in your hand.
+
+Players and setup
+-----------------
+Switch is played by at least two human players. The usual one-deck setup supports two to seven players. Each player receives seven cards. One card is placed face up to start the discard pile. The remaining cards form the draw deck.
+
+On your turn
+------------
+Play one card that matches the top discard by suit or rank. An Ace can be played at any time unless a draw penalty is waiting to be resolved. If you play an Ace, choose the suit that the next player must follow.
+
+If you cannot or do not want to play a card, enter 0 to draw one card. Your turn then passes to the next player; you do not play the drawn card during that turn. At a card-selection prompt, enter Q to quit to the main menu and confirm with Y. Enter N to continue choosing a card.
+
+Special cards
+-------------
+2: Starts a two-card draw penalty. The next player may play another 2 to add two cards to the penalty, or accept the full penalty and draw. If the player has no 2, they must accept the penalty.
+
+7: Skips the next player.
+
+Jack: Reverses the direction of play.
+
+King of Hearts: The next player draws five cards and misses their turn.
+
+Discard pile and scoring
+------------------------
+There is no points score. When the draw deck runs out, the discarded cards are shuffled back into it, keeping the top discard in place.
+
+How the game ends
+-----------------
+The first player to have no cards wins. A standard deck needs enough cards for seven per player and one starting discard.

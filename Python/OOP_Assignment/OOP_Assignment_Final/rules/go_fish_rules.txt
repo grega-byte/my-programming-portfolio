@@ -1,0 +1,26 @@
+GO FISH RULES
+=============
+
+Objective
+---------
+Collect the most books. A book is a group of four cards with the same rank, such as four Queens.
+
+Players and setup
+-----------------
+Go Fish supports two to six players. With two or three players, each player is dealt seven cards. With four to six players, each player is dealt five cards. The remaining cards form the draw deck. Any books in a player's opening hand are collected before play.
+
+On your turn
+------------
+If you have no cards and the deck still has cards, draw one before taking your turn. Choose another player who has cards, then ask for a rank that you already hold. For example, you can ask, "Do you have any 8s?"
+
+If that player has cards of the requested rank, they give you all of them. Collect any book you can make. You keep your turn.
+
+If they have none, they say "Go Fish" and you draw one card if the deck is not empty. If the card you draw is the rank you asked for, you keep your turn. Otherwise, your turn ends. If the deck is empty, no card is drawn and play moves on.
+
+Books and scoring
+-----------------
+Whenever cards are dealt, received or drawn, four matching ranks are removed from the hand and counted as one book. The game displays each player's book count. The Random, Greedy and Tactical computer strategies are available when setting up computer players.
+
+How the game ends
+-----------------
+With the standard deck, the game ends when all thirteen books are collected. It can also end when the deck is empty and a full round passes without a draw or card transfer. The player with the most books wins. If players tie for the most books, the game is a draw.
